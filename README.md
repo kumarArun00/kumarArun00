@@ -7,7 +7,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:0f172a,50:1d4ed8,100:06b6d4&text=HELLO%20WORLD&fontColor=ffffff&fontSize=55&fontAlignY=45&desc=Computer%20Science%20%7C%20Artificial%20Intelligence&descAlignY=65&descSize=18" width="100%" />
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm Arun Sahani 👋
 
 ### Computer Science & Artificial Intelligence Student
 
