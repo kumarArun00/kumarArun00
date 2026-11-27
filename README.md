@@ -16,7 +16,7 @@
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Exploring+Artificial+Intelligence;Learning+Machine+Learning;Building+Intelligent+Solutions;Turning+Ideas+Into+Code" />
 
 <p>
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/kumarAr">
 <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github" />
 </a>
 <a href="YOUR_LINKEDIN_URL">
@@ -214,7 +214,7 @@ Computer Science and Artificial Intelligence.
 
 <div align="center">
 
-<a href="https://github.com/YOUR_USERNAME">
+<a href="https://github.com/kumarArun00">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
@@ -222,7 +222,7 @@ Computer Science and Artificial Intelligence.
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:kumararun004422@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
